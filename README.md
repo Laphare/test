@@ -11,3 +11,6 @@ Learning Git and GitHub.
 - VS Code
 - Git
 - GitHub
+- Git installed
+- Local repository created
+- First commits completed
