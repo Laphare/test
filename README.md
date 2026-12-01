@@ -20,3 +20,4 @@ Learning Git and GitHub.
 This project uses feature branches for development.
 
 Changes are reviewed through Pull Requests before merging into main.
+Greeting: Hello from B
